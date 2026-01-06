@@ -1,10 +1,2 @@
-# \# Belajar Git
-
-# 
-
-# Ini repository pertama saya.
-
-# Hari ini belajar Git dan GitHub.
-
-# 
+# Halo saya dzaky, saya siap menjadi programmer
 
